@@ -1,39 +1,5 @@
 # Shape Detection Challenge
 
-## Overview
-
-This challenge tests your ability to implement shape detection algorithms that can identify and classify the  geometric shapes in images:
-
-## Setup Instructions
-
-### Prerequisites
-
-- Node.js (version 16 or higher)
-- npm or yarn package manager
-
-### Installation
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
-### Project Structure
-
-```
-shape-detector/
-├── src/
-│   ├── main.ts          # Main application code (implement here)
-│   └── style.css        # Basic styling
-├── test-images/         # Test images directory
-├── expected_results.json # Expected detection results
-├── index.html          # Application UI
-└── README.md           # This file
-```
-
 # Geometric Shape Detection
 
 A web-based application and algorithm built from scratch in TypeScript to detect and classify geometric shapes in images. This project implements computer vision techniques completely dependency-free (without relying on heavy libraries like OpenCV).
@@ -71,10 +37,38 @@ The detection pipeline is broken down into 5 core steps:
 - **Build Tool:** Vite
 - **Styling:** CSS3
 
+### Project Structure
+
+```
+shape-detector/
+├── src/
+│   ├── main.ts          # Main application code (implement here)
+│   └── style.css        # Basic styling
+├── test-images/         # Test images directory
+├── expected_results.json # Expected detection results
+├── index.html          # Application UI
+└── README.md           # This file
+```
+
 ## 🚀 Getting Started
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/your-repo-name.git
 
+## Setup Instructions
 
+### Prerequisites
+
+- Node.js (version 16 or higher)
+- npm or yarn package manager
+
+### Installation
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
